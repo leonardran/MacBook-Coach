@@ -1,0 +1,31 @@
+De coach — sprite-sheet
+=======================
+
+De app heeft een eigen coach: de cartoon-trainer uit de sprite-sheet, met
+pet, rood trainingspak en fluitje. Hij staat in de app-bundel en werkt
+zonder iets in te stellen.
+
+Zelf vervangen (mag, en gaat voor de ingebakken coach):
+
+    ~/Library/Application Support/MacBookCoach/Sprites/
+
+Zet daar PNG-bestanden neer met een transparante achtergrond:
+
+    idle.png    - met de stopwatch (IDLE)
+    focus.png   - duim op (FOCUS!)
+    alarm.png   - schreeuwt (ALARM!)
+    pause.png   - koffie op het krat (PAUZE!)
+    good.png    - met het klembord (GOED BEZIG!)
+    hero.png    - optioneel: grote afbeelding
+    tweet.png   - optioneel: de coach met het fluitje (bij een alarm-melding)
+
+Daarna: menu -> Sprites herladen (of de app opnieuw starten).
+
+De plaatjes mogen staand zijn (bijv. 165x240). De coach wordt op hoogte
+geschaald: 92 punten in het dashboard, 104 punten als hij over je scherm
+loopt en 84 punten in een melding. Voor de menubalk maakt de app zelf een
+vierkant hoofd (72x72) uit je plaatje; de ingebakken hoofden heten
+`idle-hoofd.png`, `focus-hoofd.png`, enzovoort.
+
+Nieuwe plaatjes voor de ingebakken coach zelf staan in
+Sources/MacBookCoach/Sprites en Resources/Sprites (Bron: de sprite-sheet).

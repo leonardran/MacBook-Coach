@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>nl</string>
+    <key>CFBundleDisplayName</key>
+    <string>MacBook Coach</string>
+    <key>CFBundleExecutable</key>
+    <string>MacBookCoach</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleIconName</key>
+    <string>AppIcon</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.macbookcoach.app</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>MacBook Coach</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <!-- Menubalk-app: geen Dock-icoon, geen eigen venster bij opstarten. -->
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSSupportsAutomaticTermination</key>
+    <false/>
+    <key>NSSupportsSuddenTermination</key>
+    <false/>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>MacBook Coach telt je openstaande browsertabbladen tijdens een check-up en sluit tabbladen van tegengehouden websites tijdens focus.</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>MacBook Coach sorteert losse bestanden in je downloadsmap als je op "Mappen opruimen" klikt.</string>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>MacBook Coach sorteert losse bestanden op je bureaublad als je op "Mappen opruimen" klikt.</string>
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>MacBook Coach sorteert losse bestanden in je documentenmap als je op "Mappen opruimen" klikt.</string>
+    <key>NSContactsUsageDescription</key>
+    <string>MacBook Coach zoekt het telefoonnummer van een contact op als je een appje voor iemand inplant.</string>
+    <!-- Links van andere apps en Shortcuts: macbookcoach://add?title=…&time=… of macbookcoach://import?text=… -->
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>com.macbookcoach.app</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>macbookcoach</string>
+            </array>
+        </dict>
+    </array>
+    <!-- Rechtsklik → Services in Magister of een andere app: "Zet op de lijst van MacBook Coach". -->
+    <key>NSServices</key>
+    <array>
+        <dict>
+            <key>NSMenuItem</key>
+            <dict>
+                <key>default</key>
+                <string>Zet op de lijst van MacBook Coach</string>
+            </dict>
+            <key>NSMessage</key>
+            <string>importFromService</string>
+            <key>NSPortName</key>
+            <string>MacBook Coach</string>
+            <key>NSRequiredContext</key>
+            <dict/>
+            <key>NSRestricted</key>
+            <false/>
+            <key>NSSendTypes</key>
+            <array>
+                <string>NSStringPboardType</string>
+                <string>public.utf8-plain-text</string>
+            </array>
+        </dict>
+    </array>
+    <key>NSHumanReadableCopyright</key>
+    <string>MacBook Coach — jouw persoonlijke pixel-art sportcoach.</string>
+</dict>
+</plist>
