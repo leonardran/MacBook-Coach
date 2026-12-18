@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Swift-versie
+        run: swift --version
+
+      - name: Bouwen
+        run: swift build -c release
+
+      - name: Zelftest
+        run: .build/release/MacBookCoach --selftest
+
+      - name: App-bundel
+        run: ./Scripts/build.sh release
